@@ -1,0 +1,84 @@
+body {
+  background: #87ceeb;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin: 30px 0 90px;
+}
+
+/* ⭐ grid */
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 100px;
+  justify-content: center;
+}
+
+/* wrapper */
+.house-box {
+  text-align: center;
+  padding-top: 20px;
+}
+
+/* ⭐ NUMBER — FIXED */
+.house-number {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 35px;
+  position: relative;
+  z-index: 10;
+  color: black;
+}
+
+/* house body */
+.house {
+  position: relative;
+  width: 120px;
+  height: 100px;
+  background: #f4a261;
+  border: 3px solid #333;
+  cursor:pointer
+}
+
+/* roof */
+.roof {
+  position: absolute;
+  top: -70px;
+  left: -3px;
+  width: 0;
+  height: 0;
+  border-left: 63px solid transparent;
+  border-right: 63px solid transparent;
+  border-bottom: 70px solid #e63946;
+}
+
+/* door */
+.door {
+  position: absolute;
+  bottom: 0;
+  left: 45px;
+  width: 30px;
+  height: 50px;
+  background: #6d4c41;
+}
+
+/* windows */
+.window {
+  position: absolute;
+  top: 20px;
+  left: 15px;
+  width: 25px;
+  height: 25px;
+  background: #fff;
+  border: 2px solid #333;
+}
+
+.window.right {
+  left: 75px;
+}
+.hidden{
+    display: none;
+}
